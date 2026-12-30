@@ -16,6 +16,12 @@ http://94282671.rossteleccom.net/iptv/73Y7L8MT9458R3YCTCVKCKR4/19439/index.m3u8
 
 http://94282671.rossteleccom.net/iptv/73Y7L8MT9458R3YCTCVKCKR4/19440/index.m3u8
 
+#EXTINF:0 tvg-rec="0",FreeДом UA
+
+#EXTGRP:Украина | Українські
+
+http://94282671.rossteleccom.net/iptv/73Y7L8MT9458R3YCTCVKCKR4/31810/index.m3u8
+
 #EXTINF:0 tvg-rec="0",Setanta Moldova HD
 
 #EXTGRP:Молдавия | Moldovenească
